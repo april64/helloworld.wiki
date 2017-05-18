@@ -1,0 +1,1 @@
+nginx配置，如果ip解析是*.domain.com，配置的时候，要加上server *.domain.com，否则会跳转到默认server，也就是第一个server
